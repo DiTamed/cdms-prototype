@@ -1,0 +1,14 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+SQLAlchemy==2.0.40
+psycopg2-binary==2.9.10
+pydantic-settings==2.9.1
+httpx==0.28.1
+python-multipart==0.0.20
+pandas==2.2.3
+openpyxl==3.1.5
+Faker==37.1.0
+APScheduler==3.11.0
+pytest==8.3.5
+pytest-cov==6.1.1
+locust==2.37.5
